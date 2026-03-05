@@ -1,0 +1,22 @@
+{
+    "name": "parafusodixital/meteogalicia-apiv5",
+    "description": "Small API to get rain amount in Galicia from Meteogalicia using API v5",
+    "type": "library",
+    "require": {
+    },
+    "require-dev": {
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Parafusodixital\\MeteogaliciaApiv5\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Parafuso Dixital SLU",
+            "email": "contacto@parafusodixital.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
